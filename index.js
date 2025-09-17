@@ -1,44 +1,56 @@
 // ARRAY SECTION
 // Task 1: Create an empty array called playlist
-
+let playlist = [];
 
 // Task 2: Push 3 songs to the playlist array
-
+playlist.push("Song 1", "Song 2", "Song 3");
 
 // Task 3: Update the value of the last element to be "Test"
+playlist[playlist.length - 1] = "Test";
 
-
-// Task 4: Delete the "Test" element 
+// Task 4: Delete the "Test" element
+playlist.pop();
 
 // Console log the array
+console.log("Playlist:", playlist);
 
-
-// Commit your changes with an appropriate message.
 // ----------------------------------
 // OBJECTS SECTION
 // Task 5: Create an object called 'song' with 'title', 'artist', and 'duration' properties
-
+let song = {
+  title: "My Song",
+  artist: "My Artist",
+  duration: "1:11"
+};
 
 // Task 6: Add a property 'listenedTo' to the 'song' object and set it to false
-
+song.listenedTo = false;
 
 // Task 7: Delete the 'artist' property
+delete song.artist;
 
+console.log("Song object:", song);
 
-// Commit your changes with an appropriate message.
 // ----------------------------------
 // NESTED ARRAYS & OBJECTS SECTION
-// Task 8: Create an object called 'album' with properties song's album's 'name', 'year', and 'songs' (leave 'songs' as empty array for now)
-
+// Task 8: Create an object called 'album' with properties: 'name', 'year', and 'songs'
+let album = {
+  name: "My Album",
+  year: 2024,
+  songs: []
+};
 
 // Task 9: Add your song object (task 5) to the empty songs array in the album object
-
+album.songs.push(song);
 
 // Console log the length of the album's songs array to confirm it worked
+console.log("Number of songs in album:", album.songs.length);
 
-// Task 10: Update the title of the song to be all lowercase. 
+// Task 10: Update the title of the song to be all lowercase
+album.songs[0].title = album.songs[0].title.toLowerCase();
+
 // Console log the album object to check your change
-
+console.log("Album object:", album);
 
 // Commit your changes with an appropriate message.
 // ----------------------------------

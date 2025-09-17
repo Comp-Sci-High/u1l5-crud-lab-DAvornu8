@@ -56,6 +56,9 @@ console.log("Album object:", album);
 // ----------------------------------
 // EXTRA CREDIT
 // Use prompt-sync to prompt the user to enter the title, artist, and duration
+let title = prompt("Song title: ");
+let artist = prompt("Song artist: ");
+let duration = prompt("Song duration: ");
 
 // Use the user info to create a new song object
 
